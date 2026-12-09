@@ -1,39 +1,30 @@
-# Income & Expense Tracker
+# Income and Expense Tracker
 
-## About the Project
-The Income & Expense Tracker is a simple and responsive web application that helps users manage their personal finances. Users can add income and expenses, track their balance, and view transaction history.
+## Project Description
+The Income and Expense Tracker is a simple web-based application used to manage personal finances. It helps users record their income and expenses, monitor their spending, and calculate their remaining balance.
 
 ## Features
-- Add income and expenses
-- View total income, expenses, and balance
-- Delete transactions
-- Search transactions
-- Filter by type and category
-- Save transactions using LocalStorage
-- Dark mode
-- Export transactions as CSV
-- Responsive design
+- Add income details.
+- Add daily expenses.
+- View total income.
+- View total expenses.
+- Calculate available balance.
+- Simple and user-friendly interface.
+- Track financial records easily.
 
 ## Technologies Used
-- HTML5
-- CSS3
+- HTML
+- CSS
 - JavaScript
-- Browser LocalStorage
 
 ## How to Run
-1. Download or clone this repository.
-2. Open the project folder in VS Code.
-3. Open `index.html` using Live Server.
-4. Start managing your transactions.
+1. Open the project folder in Visual Studio Code.
+2. Open the `index.html` file.
+3. Run it using Live Server or a web browser.
 
-## Project Structure
-- `index.html` – Application structure
-- `style.css` – Styling and responsive design
-- `script.js` – Application functionality
-- `README.md` – Project documentation
+## Project Demo
+[Click here to view Income and Expense Tracker](file:///C:/Users/Katta%20Pushpanjali/OneDrive/%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88/income%20expense%20tracker/index.html)
 
-## AI Usage Note
-AI tools were used for learning, guidance, debugging, and improving the project. The application was tested by the developer.
+## Conclusion
+This project helps users manage their daily financial activities by tracking income and expenses in one place. It makes personal budget management simple and organized.
 
-## Author
-Developed as part of the SheBuilds Milestone Projects.
